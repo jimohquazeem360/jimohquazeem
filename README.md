@@ -13,20 +13,6 @@
 
 I am a Cybersecurity enthusiast with a hands-on focus on **penetration testing**, **red team tradecraft**, and **DFIR**. Currently building depth in offensive security.
 
----
-
-## What I Work On
-
-**Offensive Security**
-
-**Digital Forensics & Incident Response**
-
-**Applied Cryptography**
-
-**Threat Intelligence**
-
-**Security Tooling**
-.
 
 ---
 
