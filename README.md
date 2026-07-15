@@ -13,17 +13,6 @@
 
 I am a Cybersecurity enthusiast with a hands-on focus on **penetration testing**, **red team tradecraft**, and **DFIR**. Currently building depth in offensive security.
 
-
----
-
-## Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| DFIR Case Study: AD Compromise | Synthetic incident report covering Mimikatz, PtH, DCSync, Golden Ticket, exfil, and persistence, with formal hypothesis analysis | Markdown, DFIR methodology |
-| Security Analyzer Toolkit | Password strength checker, malware pattern scanner, system recon and logging | Python |
-
-
 ---
 
 ## Lab & Toolset
@@ -39,7 +28,6 @@ I am a Cybersecurity enthusiast with a hands-on focus on **penetration testing**
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
----
 
 ---
 
